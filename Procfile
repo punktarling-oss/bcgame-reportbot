@@ -1,0 +1,1 @@
+worker: python bcgame_bot.py
